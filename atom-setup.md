@@ -25,20 +25,18 @@ alias a='atom'
     keepMarkdownLineBreakWhitespace: false
   core:
     autoHideMenuBar: true
-    themes: [
-      "one-light-ui"
-      "solarized-light-syntax"
-    ]
   editor:
     invisibles: {}
     scrollPastEnd: true
     showIndentGuide: true
-    showInvisibles: true
   "theme-switch":
     profiles: [
       "one-light-ui solarized-light-syntax"
       "one-dark-ui one-dark-syntax"
     ]
+  "bracket-matcher":
+    autocompleteBrackets: false
+    autocompleteSmartQuotes: false
 ".source.styl":
   whitespace:
     removeTrailingWhitespace: true
