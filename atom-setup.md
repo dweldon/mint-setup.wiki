@@ -1,17 +1,22 @@
 ## install
+```sh
 sudo add-apt-repository ppa:webupd8team/atom
 sudo apt-get update
 sudo apt-get install atom
+```
 
 ## .bashrc
+```
 alias a='atom'
+```
 
 ## packages
-language-jade
-Stylus
-script-runner
+* language-jade
+* Stylus
+* script-runner
 
 ## config.cson
+```coffee
 "*":
   welcome:
     showOnStartup: false
@@ -40,7 +45,9 @@ script-runner
 ".jade.source":
   whitespace:
     removeTrailingWhitespace: true
-
+```
 
 ## git
+```sh
 git config --global core.editor "atom --wait"
+```
