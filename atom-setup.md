@@ -14,6 +14,7 @@ alias a='atom'
 * language-jade
 * Stylus
 * script-runner
+* theme-switch
 
 ## config.cson
 ```coffee
