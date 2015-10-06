@@ -12,6 +12,7 @@ alias a='atom'
 
 ## packages
 * language-jade
+* linter-coffeelint
 * minimap
 * Stylus
 * script-runner
