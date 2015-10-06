@@ -12,6 +12,7 @@ alias a='atom'
 
 ## packages
 ```sh
+apm install atom-prettify
 apm install language-jade
 apm install linter-coffeelint
 apm install minimap
