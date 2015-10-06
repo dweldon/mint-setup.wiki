@@ -11,12 +11,14 @@ alias a='atom'
 ```
 
 ## packages
-* language-jade
-* linter-coffeelint
-* minimap
-* Stylus
-* script-runner
-* theme-switch
+```sh
+apm install language-jade
+apm install linter-coffeelint
+apm install minimap
+apm install Stylus
+apm install script-runner
+apm install theme-switch
+```
 
 ## config.cson
 ```coffee
