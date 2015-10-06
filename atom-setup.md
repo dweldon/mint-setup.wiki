@@ -30,6 +30,10 @@ apm install theme-switch
     keepMarkdownLineBreakWhitespace: false
   core:
     autoHideMenuBar: true
+    themes: [
+      "one-light-ui"
+      "solarized-light-syntax"
+    ]
   editor:
     invisibles: {}
     scrollPastEnd: true
@@ -42,6 +46,9 @@ apm install theme-switch
   "bracket-matcher":
     autocompleteBrackets: false
     autocompleteSmartQuotes: false
+  linter:
+    errorPanelHeight: 172
+    showErrorInline: false
 ".source.styl":
   whitespace:
     removeTrailingWhitespace: true
