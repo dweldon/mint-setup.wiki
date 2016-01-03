@@ -12,11 +12,15 @@ alias a='atom'
 
 ## packages
 ```sh
-apm install atom-prettify
-apm install language-jade
-apm install linter-coffeelint
-apm install minimap
 apm install Stylus
+apm install atom-prettify
+apm install javascript-snippets
+apm install language-babel
+apm install language-jade
+apm install linter
+apm install linter-coffeelint
+apm install linter-jscs
+apm install minimap
 apm install script-runner
 apm install theme-switch
 ```
@@ -31,10 +35,6 @@ apm install theme-switch
     keepMarkdownLineBreakWhitespace: false
   core:
     autoHideMenuBar: true
-    themes: [
-      "one-light-ui"
-      "solarized-light-syntax"
-    ]
   editor:
     invisibles: {}
     scrollPastEnd: true
@@ -45,11 +45,12 @@ apm install theme-switch
       "one-dark-ui one-dark-syntax"
     ]
   "bracket-matcher":
-    autocompleteBrackets: false
     autocompleteSmartQuotes: false
+  minimap: {}
   linter:
-    errorPanelHeight: 172
     showErrorInline: false
+    errorPanelHeight: 194
+  "language-babel": {}
 ".source.styl":
   whitespace:
     removeTrailingWhitespace: true
