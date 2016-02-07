@@ -5,11 +5,6 @@ sudo apt-get update
 sudo apt-get install atom
 ```
 
-## .bashrc
-```
-alias a='atom'
-```
-
 ## packages
 ```sh
 apm install Stylus
@@ -28,33 +23,35 @@ apm install theme-switch
 ## config.cson
 ```coffee
 "*":
-  welcome:
-    showOnStartup: false
-  whitespace:
-    ignoreWhitespaceOnCurrentLine: false
-    keepMarkdownLineBreakWhitespace: false
+  "bracket-matcher":
+    autocompleteSmartQuotes: false
   core:
     autoHideMenuBar: true
   editor:
     invisibles: {}
     scrollPastEnd: true
     showIndentGuide: true
+  "language-babel": {}
+  linter:
+    errorPanelHeight: 194
+    showErrorInline: false
+  "linter-eslint": {}
+  "linter-jscs":
+    fixOnSave: true
   "theme-switch":
     profiles: [
       "one-light-ui solarized-light-syntax"
       "one-dark-ui one-dark-syntax"
     ]
-  "bracket-matcher":
-    autocompleteSmartQuotes: false
-  minimap: {}
-  linter:
-    showErrorInline: false
-    errorPanelHeight: 194
-  "language-babel": {}
-".source.styl":
+  welcome:
+    showOnStartup: false
+  whitespace:
+    ignoreWhitespaceOnCurrentLine: false
+    keepMarkdownLineBreakWhitespace: false
+".jade.source":
   whitespace:
     removeTrailingWhitespace: true
-".jade.source":
+".source.styl":
   whitespace:
     removeTrailingWhitespace: true
 ```
