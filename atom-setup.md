@@ -1,10 +1,3 @@
-## install
-```sh
-sudo add-apt-repository ppa:webupd8team/atom
-sudo apt-get update
-sudo apt-get install atom
-```
-
 ## packages
 ```sh
 apm install Stylus
@@ -54,9 +47,4 @@ apm install theme-switch
 ".source.styl":
   whitespace:
     removeTrailingWhitespace: true
-```
-
-## git
-```sh
-git config --global core.editor "atom --wait"
 ```
