@@ -2,6 +2,7 @@
 ```sh
 apm install Stylus
 apm install atom-prettify
+apm install autoclose-html
 apm install javascript-snippets
 apm install language-babel
 apm install language-jade
@@ -16,6 +17,7 @@ apm install theme-switch
 ## config.cson
 ```coffee
 "*":
+  "autoclose-html": {}
   "bracket-matcher":
     autocompleteSmartQuotes: false
   core:
