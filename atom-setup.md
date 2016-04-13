@@ -31,7 +31,6 @@ apm install theme-switch
   linter:
     errorPanelHeight: 194
     showErrorInline: false
-  "linter-eslint": {}
   "linter-jscs":
     fixOnSave: true
   "theme-switch":
