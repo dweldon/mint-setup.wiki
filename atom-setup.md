@@ -9,6 +9,7 @@ apm install language-jade
 apm install linter
 apm install linter-coffeelint
 apm install linter-jscs
+apm install linter-stylint
 apm install minimap
 apm install react-es6-snippets
 apm install script-runner
