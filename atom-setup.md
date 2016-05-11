@@ -6,6 +6,7 @@ apm install autoclose-html
 apm install javascript-snippets
 apm install language-babel
 apm install language-jade
+apm install language-postcss
 apm install linter
 apm install linter-coffeelint
 apm install linter-jscs
