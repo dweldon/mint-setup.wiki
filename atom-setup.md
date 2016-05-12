@@ -9,8 +9,7 @@ apm install language-jade
 apm install language-postcss
 apm install linter
 apm install linter-coffeelint
-apm install linter-jscs
-apm install linter-stylint
+apm install linter-eslint
 apm install minimap
 apm install react-es6-snippets
 apm install script-runner
@@ -33,7 +32,7 @@ apm install theme-switch
   linter:
     errorPanelHeight: 194
     showErrorInline: false
-  "linter-jscs":
+  "linter-eslint":
     fixOnSave: true
   "theme-switch":
     profiles: [
