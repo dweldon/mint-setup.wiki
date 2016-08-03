@@ -1,20 +1,36 @@
 ## packages
 ```sh
-apm install Stylus
-apm install atom-prettify
-apm install autoclose-html
-apm install javascript-snippets
-apm install language-babel
-apm install language-jade
-apm install linter
-apm install linter-coffeelint
-apm install linter-eslint
-apm install minimap
-apm install react-snippets
-apm install script-runner
-apm install theme-switch
+apm install Stylus \
+atom-prettify \
+autoclose-html \
+javascript-snippets \
+language-babel \
+language-jade \
+linter \
+linter-coffeelint \
+linter-eslint \
+minimap \
+react-snippets \
+script-runner \
+theme-switch
 
-npm install -g eslint babel-eslint eslint-plugin-react eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-flowtype
+npm install -g eslint \
+babel-eslint \
+eslint-config-airbnb \
+eslint-plugin-react \
+eslint-plugin-import \
+eslint-plugin-jsx-a11y \
+eslint-plugin-flowtype
+```
+
+### .eslintrc.json
+```json
+{
+  "extends": "airbnb",
+  "rules": {
+    "max-len": ["error", 80, 2]
+  }
+}
 ```
 
 ## config.cson
@@ -34,6 +50,7 @@ npm install -g eslint babel-eslint eslint-plugin-react eslint-plugin-import esli
     errorPanelHeight: 194
     showErrorInline: false
   "linter-eslint":
+    eslintRulesDir: "/home/dave/Work"
     fixOnSave: true
     useGlobalEslint: true
   "theme-switch":
