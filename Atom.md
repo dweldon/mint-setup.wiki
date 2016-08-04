@@ -1,6 +1,7 @@
 ## packages
 ```sh
 apm install Stylus \
+atom-csscomb \
 atom-prettify \
 autoclose-html \
 javascript-snippets \
@@ -36,6 +37,8 @@ eslint-plugin-flowtype
 ## config.cson
 ```coffee
 "*":
+  "atom-csscomb":
+    executeOnSave: true
   "autoclose-html": {}
   "bracket-matcher":
     autocompleteSmartQuotes: false
