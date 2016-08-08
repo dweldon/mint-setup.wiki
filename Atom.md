@@ -1,7 +1,6 @@
 ## packages
 ```sh
 apm install Stylus \
-atom-csscomb \
 atom-prettify \
 autoclose-html \
 javascript-snippets \
@@ -15,30 +14,9 @@ react-snippets \
 script-runner \
 theme-switch
 
-npm install -g eslint \
-babel-eslint \
-eslint-config-airbnb \
-eslint-plugin-react \
-eslint-plugin-import \
-eslint-plugin-jsx-a11y \
-eslint-plugin-flowtype
-```
-
-### .eslintrc.json
-```json
-{
-  "extends": "airbnb",
-  "rules": {
-    "max-len": ["error", 80, 2]
-  }
-}
-```
-
 ## config.cson
 ```coffee
 "*":
-  "atom-csscomb":
-    executeOnSave: true
   "autoclose-html": {}
   "bracket-matcher":
     autocompleteSmartQuotes: false
