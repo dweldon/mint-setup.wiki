@@ -31,9 +31,7 @@ theme-switch
     errorPanelHeight: 194
     showErrorInline: false
   "linter-eslint":
-    eslintRulesDir: "/home/dave/Work"
     fixOnSave: true
-    useGlobalEslint: true
   "theme-switch":
     profiles: [
       "one-light-ui solarized-light-syntax"
