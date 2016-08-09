@@ -13,6 +13,7 @@ minimap \
 react-snippets \
 script-runner \
 theme-switch
+```
 
 ## config.cson
 ```coffee
