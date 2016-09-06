@@ -1,3 +1,13 @@
+## NEW
+
+Mint now includes ruby 2.3 by default. You only need to:
+
+```bash
+sudo apt-get install -y ruby2.3-dev
+```
+
+## OLD
+
 This will install ruby `2.2`. I'd recommend running each line one at a time.
 
 ```bash
