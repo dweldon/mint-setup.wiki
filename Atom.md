@@ -35,7 +35,7 @@ theme-switch
     fixOnSave: true
   "theme-switch":
     profiles: [
-      "one-light-ui solarized-light-syntax"
+      "one-light-ui one-light-syntax"
       "one-dark-ui one-dark-syntax"
     ]
   "tree-view":
