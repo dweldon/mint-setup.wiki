@@ -4,6 +4,7 @@ Mint now includes ruby 2.3 by default. You only need to:
 
 ```bash
 sudo apt-get install -y ruby2.3-dev
+sudo gem instal middleman -v 3.2.0
 ```
 
 ## OLD
