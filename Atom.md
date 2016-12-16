@@ -6,11 +6,11 @@ autoclose-html \
 javascript-snippets \
 language-babel \
 language-jade \
+language-vue \
 linter \
 linter-coffeelint \
 linter-eslint \
 minimap \
-react-snippets \
 script-runner \
 theme-switch
 ```
@@ -23,6 +23,7 @@ theme-switch
     autocompleteSmartQuotes: false
   core:
     autoHideMenuBar: true
+    telemetryConsent: "limited"
   editor:
     invisibles: {}
     scrollPastEnd: true
@@ -33,6 +34,7 @@ theme-switch
     showErrorInline: false
   "linter-eslint":
     fixOnSave: true
+    lintHtmlFiles: true
   "theme-switch":
     profiles: [
       "one-light-ui one-light-syntax"
