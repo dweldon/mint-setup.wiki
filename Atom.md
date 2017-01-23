@@ -3,6 +3,7 @@
 apm install Stylus \
 atom-prettify \
 autoclose-html \
+file-icons \
 javascript-snippets \
 language-babel \
 language-jade \
