@@ -3,14 +3,18 @@
 apm install Stylus \
 atom-prettify \
 autoclose-html \
+busy-signal \
 file-icons \
+intentions \
 javascript-snippets \
 language-babel \
+language-graphql \
 language-jade \
 language-vue \
 linter \
 linter-coffeelint \
 linter-eslint \
+linter-ui-default \
 minimap \
 script-runner \
 theme-switch
@@ -36,6 +40,9 @@ theme-switch
   "linter-eslint":
     fixOnSave: true
     lintHtmlFiles: true
+  "linter-ui-default":
+    showPanel: true
+  minimap: {}
   "theme-switch":
     profiles: [
       "one-light-ui one-light-syntax"
