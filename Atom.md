@@ -5,6 +5,7 @@ atom-prettify \
 autoclose-html \
 busy-signal \
 file-icons \
+gruvbox-plus-syntax \
 intentions \
 javascript-snippets \
 language-babel \
@@ -16,8 +17,7 @@ linter-coffeelint \
 linter-eslint \
 linter-ui-default \
 minimap \
-script-runner \
-theme-switch
+script-runner
 ```
 
 ## config.cson
@@ -29,25 +29,25 @@ theme-switch
   core:
     autoHideMenuBar: true
     telemetryConsent: "limited"
+    themes: [
+      "one-dark-ui"
+      "gruvbox-plus-syntax"
+    ]
   editor:
     invisibles: {}
     scrollPastEnd: true
     showIndentGuide: true
+  "exception-reporting":
+    userId: "5efd2d5d-280d-4d5d-a265-909c48d004b8"
+  "gruvbox-plus-syntax": {}
   "language-babel": {}
-  linter:
-    errorPanelHeight: 194
-    showErrorInline: false
+  linter: {}
   "linter-eslint":
     fixOnSave: true
     lintHtmlFiles: true
   "linter-ui-default":
+    panelHeight: 69
     showPanel: true
-  minimap: {}
-  "theme-switch":
-    profiles: [
-      "one-light-ui one-light-syntax"
-      "one-dark-ui one-dark-syntax"
-    ]
   "tree-view":
     hideVcsIgnoredFiles: true
   welcome:
