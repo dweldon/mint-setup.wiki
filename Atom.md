@@ -17,7 +17,8 @@ linter-coffeelint \
 linter-eslint \
 linter-ui-default \
 minimap \
-script-runner
+script-runner \
+toggle-quotes
 ```
 
 ## config.cson
