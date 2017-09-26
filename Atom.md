@@ -47,8 +47,9 @@ toggle-quotes
     fixOnSave: true
     lintHtmlFiles: true
   "linter-ui-default":
-    panelHeight: 69
     showPanel: true
+  "toggle-quotes":
+    quoteCharacters: "\"'`"
   "tree-view":
     hideVcsIgnoredFiles: true
   welcome:
